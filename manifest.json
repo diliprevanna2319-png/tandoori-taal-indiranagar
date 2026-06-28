@@ -1,0 +1,12 @@
+{
+  "name": "Restaurant",
+  "short_name": "Restaurant",
+  "description": "Restaurant website with WhatsApp table reservations.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#120a06",
+  "theme_color": "#120a06",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
